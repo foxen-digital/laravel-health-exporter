@@ -1,0 +1,50 @@
+{
+    "name": "foxen-digital/laravel-health-exporter",
+    "description": "Export health and fitness data to CSV/JSON formats from Laravel applications",
+    "keywords": ["laravel", "health", "fitness", "export", "csv", "json"],
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Foxen Digital",
+            "email": "hello@foxendigital.co.uk"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/database": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0",
+        "orchestra/testbench": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "FoxenDigital\\HealthExporter\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FoxenDigital\\HealthExporter\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "FoxenDigital\\HealthExporter\\HealthExporterServiceProvider"
+            ],
+            "aliases": {
+                "HealthExporter": "FoxenDigital\\HealthExporter\\Facades\\HealthExporter"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
